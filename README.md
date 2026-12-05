@@ -674,7 +674,7 @@ adb shell "mount -o remount,ro /system"
 
 | Maydon | Qiymat |
 |--------|--------|
-| **Hisobot raqami** | UZ-2024-001 |
+| **Hisobot raqami** | UZ-2026-001 |
 | **Versiya** | 1.0 |
 | **Sana** | 2024-12-04 |
 | **Muallif** | Security Researcher |
