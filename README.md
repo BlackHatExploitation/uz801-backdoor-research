@@ -676,7 +676,7 @@ adb shell "mount -o remount,ro /system"
 |--------|--------|
 | **Hisobot raqami** | UZ-2026-001 |
 | **Versiya** | 1.0 |
-| **Sana** | 2024-12-04 |
+| **Sana** | 2026-12-04 |
 | **Muallif** | Security Researcher |
 | **Tekshiruvchi** | - |
 | **Litsenziya** | CC BY 4.0 |
